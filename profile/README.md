@@ -2,77 +2,97 @@
   <a href="./README.md"><b>English</b></a> | <a href="./README_RU.md"><b>Русский</b></a>
 </p>
 
-# Hi there, we are BMProjects (BMP) 👋
+# BMProjects - More Than Just Mods
 
-We are an international independent game development and modding studio. Our mission is to transform the gaming experience, build massive immersive worlds, and set new quality standards in the industry.
+<img width="1920" height="240" alt="BMProjects" src="https://github.com/user-attachments/assets/309290f4-0f35-4e06-a882-bce516903ca5" />
 
-By leveraging a **"Living Service"** model, we continuously evolve our projects based on analytics and community feedback, delivering rapid updates and maintaining high operational standards.
+**We build new worlds. Rethink gameplay. Develop our own technologies.**
 
----
+BMProjects (BMP) is an independent international game development and modding studio. We create large-scale modpacks, unique gameplay mechanics, developer tools, and comprehensive localizations.
 
-## Featured Projects
+**500,000+ downloads | 20+ team members | Minecraft & Hytale**
 
-| Project | Status | Platform / Versions | Description |
-| :--- | :--- | :--- | :--- |
-| **Melody of Utopia** *(coming soon)* | In Active Development | Minecraft 1.21.1 NeoForge | Our flagship project in development for over 10 months. A complete overhaul of the gameplay experience. |
-| **[Endless Rise: Remastered](https://github.com/BMProjects-Development/Endless-Rise-Remastered)** | Live & Operating | Minecraft 1.16.5 Forge | A massive hit that reached #1 in the "Hidden Gem" category with **100 000+ downloads**. |
-| **[Gloomy Rise](https://github.com/BMProjects-Development/Gloomy-Rise)** | Live & Operating | Minecraft 1.16.5 Forge | TechnoMagical Hardcore and RPG Modpack. |
-| **[Sacred Logistics](https://github.com/BMProjects-Development/Sacred-Logistics)** | Live & Operating | Minecraft 1.16.5 Forge | Modpack about Technology progression with unique mechanics. |
-| <a href="./PROJECTS_LIST.md"><b>**Other Projects**</b></a> | Planning & Dev | Minecraft & Hytale | We are constantly expanding our ecosystem with new immersive worlds. |
+[Our Projects](./PROJECTS_LIST.md) | [CurseForge](https://www.curseforge.com/members/thebarmaxx/projects) | [Discord](https://discord.gg/9GWKBVw3Ty) | [Telegram](https://t.me/BMProjects)
 
 ---
 
-## Our Tech Stack
+## Flagship Projects
 
-| Category | Technologies & Tools |
+### Melody of Utopia
+
+**An entire universe within Minecraft.**
+
+`Minecraft 1.21.1` | `NeoForge` | `Coming Soon`
+
+Our most ambitious project yet, featuring an original universe, an immersive storyline, unique gameplay systems, and over 1,000 quests in the first chapter alone.
+
+[Watch the Gameplay Trailer](https://youtu.be/wlhPdo8TF10)
+
+### Endless Rise: Remastered
+
+**From primitive tools to space exploration.**
+
+`Minecraft 1.16.5` | `Forge`
+
+A large-scale technology-focused modpack featuring civilization-based progression, custom gameplay mechanics, and hundreds of quests.
+
+**100,000+ downloads | Ranked #1 in Hidden Gems on CurseForge**
+
+[CurseForge](https://www.curseforge.com/minecraft/modpacks/endless-rise-remastered) | [GitHub](https://github.com/BMProjects-Development/Endless-Rise-Remastered)
+
+---
+
+Beyond our flagship projects, we develop dozens of mods, modpacks, developer tools, and localizations for Minecraft and Hytale.
+
+**[Explore Our Full Project Portfolio](./PROJECTS_LIST.md)**
+
+---
+
+## Our Approach
+
+We don't just combine existing mods — we build complete, distinct gaming experiences around them.
+
+- **Game Design** - thoughtfully designed progression, interconnected mechanics, and distinctive atmospheres.
+- **Technology** - in-house tools, libraries, and gameplay systems.
+- **Long-Term Development** - regular updates and close collaboration with our community.
+- **Accessibility** - a commitment to keeping our core projects free to play.
+
+## Technologies
+
+| Category | Technologies |
 | :--- | :--- |
-| **Languages** | `Kotlin`, `Java`, `JavaScript` (KubeJS Scripting), `ZenScript` (CraftTweaker Scripting) |
-| **Frameworks & APIs** | `Forge API`, `Fabric API`, `NeoForge` |
-| **Build Tools** | `Gradle` |
-| **Profiling & Opt** | `Spark Profiler` |
-| **Data Structures** | `JSON`, `NBT Structures` |
+| **Languages** | `Java` · `Kotlin` · `JavaScript` · `ZenScript` |
+| **Platforms** | `NeoForge` · `Forge` · `Fabric` |
+| **Tools** | `Gradle` · `KubeJS` · `CraftTweaker` · `Spark` |
+| **Data** | `JSON` · `NBT` |
+| **Development Workflow** | `Git` · `GitHub Projects` |
+
+## Our Team
+
+Over 20 team members united by a shared goal: creating memorable gaming experiences and raising the standard of game modding.
+
+**Founder & CEO - [Maxim (BarMaxx)](https://github.com/BarMaxx)**
+
+Studio strategy, game design, and product management. Over 4.5 years of experience in game modding and game server development.
 
 ---
 
-## International Team
+## Community & Partnerships
 
-BMP is a decentralized team of **20+ professionals** spanning across Russia, the CIS and Europe. We bring together developers, designers, writers, and sound engineers working via a transparent remote workflow on GitHub.
+| Category | Platforms |
+| :--- | :--- |
+| **Community** | [Discord](https://discord.gg/9GWKBVw3Ty) · [Telegram](https://t.me/BMProjects) · [Reddit](https://www.reddit.com/r/BMProjects/) · [VK](https://vk.com/bmprojects) |
+| **Media** | [YouTube](https://www.youtube.com/@TheBMProjects) · [TikTok](https://www.tiktok.com/@bmprojectsoff) |
+| **Projects** | [CurseForge](https://www.curseforge.com/members/thebarmaxx/projects) · [Modrinth](https://modrinth.com/user/BarMaxx) |
+| **Support Us** | [Patreon](https://www.patreon.com/c/BMProjectsMinecraft) · [Boosty](https://boosty.to/barmaxx) |
 
----
+Community support allows us to grow our studio, develop new projects, and keep them accessible to players.
 
-
-
-## Leadership & Core Development
-
-* **Founder & CEO / Lead Developer:** **Maxim** ([@BarMaxx](https://github.com/BarMaxx))  
-  *Directing studio operations, project architecture, and core development for over 4.5 years within the Minecraft modding and game development industry.*
-
----
-
-## Useful Information & Links
-
-### Main Community Hubs
-* **[Telegram](https://t.me/BMProjects)** - Our main community hub with the faster news.
-* **[Discord](https://discord.gg/9GWKBVw3Ty)** - Our main community hub for chats, updates, and tech support.
-* **[Reddit](https://www.reddit.com/r/BMProjects/)** - Our international platform for discussions and community feedback.
-* **[VK](https://vk.com/bmprojects)** - Our official VK community for regional news and announcements.
-
-### Media & Content
-* **[YouTube](https://www.youtube.com/@TheBMProjects)** - Project showcases, trailers, and development insights.
-* **[TikTok](https://www.tiktok.com/@bmprojectsoff)** - Short previews, teasers, and fun moments.
-
-### Project Platforms
-* **[CurseForge](https://www.curseforge.com/members/thebarmaxx/projects)** - Download and easily install our projects.
-* **[Modrinth](https://modrinth.com/user/BarMaxx)** - A fast and modern platform to access our mods and modpacks.
-
-### Support the Studio
-* **[Patreon](https://www.patreon.com/c/BMProjectsMinecraft)** - Subscribe to unlock exclusive perks and support our development.
-* **[Boosty](https://boosty.to/barmaxx)** - Subscribe to unlock exclusive perks and support our development (Regional).
-
-### Other
-* **Email** = `bmpland.main@gmail.com` or `bmpland.main@mail.ru`
+**Business & Partnership Inquiries:** [bmpland.main@gmail.com](mailto:bmpland.main@gmail.com) | [bmpland.main@mail.ru](mailto:bmpland.main@mail.ru)
 
 ---
+
 <p align="center">
+  <b>BMProjects</b><br>
   <i>Building the future of gaming, step by step.</i>
 </p>
