@@ -50,7 +50,7 @@ Beyond our flagship projects, we develop dozens of mods, modpacks, developer too
 
 ## Our Approach
 
-We don't just combine existing mods — we build complete, distinct gaming experiences around them.
+We don't just combine existing mods - we build complete, distinct gaming experiences around them.
 
 - **Game Design** - thoughtfully designed progression, interconnected mechanics, and distinctive atmospheres.
 - **Technology** - in-house tools, libraries, and gameplay systems.
